@@ -269,6 +269,11 @@ Stored the screenshots / recordings inside the proof/ folder.
 - Google Sheet showing inserted rows 
 - Gmail inbox showing those emails were marked as Read
 ---
+## 🎥 Demo Video (Screen Recording)
+The demo video file was larger than GitHub’s 100MB upload limit, so I uploaded it to Google Drive instead.
+
+Drive Link: https://drive.google.com/file/d/1yJTDW3RcpnghQYcU5EdLX5zN5Xdhex41/view
+
 
 ## Summary
 This automation:
